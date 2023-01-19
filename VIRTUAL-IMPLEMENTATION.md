@@ -22,6 +22,7 @@
 BILL OF MATERIAL
 
 |SL.NO|COMPONENTS|DISCRIPTION|QUANTITY|PRICE|
+|-----|----------|-----------|--------|-----|
 
 
 

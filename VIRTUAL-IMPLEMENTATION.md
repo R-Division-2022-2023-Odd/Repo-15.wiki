@@ -16,7 +16,8 @@
  CIRCUITS DIAGRAM
 
 
-![CIRCUIT](https://user-images.githubusercontent.com/120176005/213650240-45c39629-ad5e-493c-8355-c8cea6c0e588.PNG)
+![INPUT (2)](https://user-images.githubusercontent.com/120176005/213656938-e234aa7f-772c-4f4e-b47f-16af6c75ff5f.PNG)
+
 
 
 
@@ -29,9 +30,8 @@ BILL OF MATERIAL
 |02|BREAD BOARD|HALF SIZE|01|200|
 |03|PHONE|12CM*5CM|01|15000|
 |04|BLUETOOTH|-|01|250|
-|05|PUSH BUTTON|-|01|180|
-|06|CABLE|20CM|1|250|
-|07|WIRE|Male to Male|5|50|
+|05|CABLE|20CM|1|250|
+|06|WIRE|Male to Male|5|50|
     
 
 

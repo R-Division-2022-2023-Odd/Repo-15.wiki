@@ -52,6 +52,12 @@ CIRCUIT DIAGRAM
 ![INDICATION (2)](https://user-images.githubusercontent.com/120176005/213650951-f9629d25-e25a-46f0-90f3-d152b95d43ec.PNG)
 
 
+## Flowchart
+
+![40da0e09-308e-44db-87df-6887d67e66d6](https://user-images.githubusercontent.com/120102752/213654601-2f6a13dc-1c77-4fcb-9053-4d1345970455.JPG)
+
+
+
 
 
 

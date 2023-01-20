@@ -16,7 +16,8 @@
  CIRCUITS DIAGRAM
 
 
-![Screenshot (65)](https://user-images.githubusercontent.com/120154156/213643733-4743c397-78d5-4433-9b6f-6f3fcd72ffa8.png)
+![CIRCUIT](https://user-images.githubusercontent.com/120176005/213650240-45c39629-ad5e-493c-8355-c8cea6c0e588.PNG)
+
 
 
 
@@ -36,6 +37,22 @@ BILL OF MATERIAL
 
 
 # INDICATION UNIT
+
+**  3D MODELLING**
+
+![ir sensor](https://user-images.githubusercontent.com/120176005/213649806-ea6e0aa5-9b03-4826-9ba4-887e6cf50e48.PNG)
+
+
+ 
+![LED (2)](https://user-images.githubusercontent.com/120176005/213650680-18cdb619-1a64-41d4-873f-4f2f91232ac5.PNG)
+
+
+CIRCUIT DIAGRAM
+
+![INDICATION (2)](https://user-images.githubusercontent.com/120176005/213650951-f9629d25-e25a-46f0-90f3-d152b95d43ec.PNG)
+
+
+
 
 
 

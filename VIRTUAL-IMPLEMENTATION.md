@@ -1,19 +1,19 @@
 
 
-**************USER INPUT**************
+## USER INPUT
 
-****3D MODELLING****
+## 3D MODELLING
 
 ![phone](https://user-images.githubusercontent.com/120176005/213504716-4add8195-3191-4428-99e3-876dd8dfea65.PNG)
 
- FLOW CHART
+##  FLOW CHART
 
 
 
 ![FLOW CHAET](https://user-images.githubusercontent.com/120176005/213524080-707429e2-4670-4f94-80a9-c6b8f60ed373.PNG)
 
 
- CIRCUITS DIAGRAM
+##  CIRCUITS DIAGRAM
 
 
 ![INPUT (2)](https://user-images.githubusercontent.com/120176005/213656938-e234aa7f-772c-4f4e-b47f-16af6c75ff5f.PNG)
@@ -22,7 +22,7 @@
 
 
 
-BILL OF MATERIAL
+## BILL OF MATERIAL
 
 |SL.NO|COMPONENTS|DISCRIPTION|QUANTITY|PRICE|
 |-----|----------|-----------|--------|-----|

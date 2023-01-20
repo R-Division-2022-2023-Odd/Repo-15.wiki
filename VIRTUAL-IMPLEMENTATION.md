@@ -16,7 +16,8 @@
  CIRCUITS DIAGRAM
 
 
-![CIRCUIT (2)](https://user-images.githubusercontent.com/120176005/213528726-7b5d01c8-4428-4c5a-94d3-2b68422c7fcb.PNG)
+![Screenshot (65)](https://user-images.githubusercontent.com/120154156/213643733-4743c397-78d5-4433-9b6f-6f3fcd72ffa8.png)
+
 
 
 BILL OF MATERIAL

@@ -1,5 +1,4 @@
 
-
 ## USER INPUT
 
 ## 3D MODELLING
@@ -55,6 +54,25 @@ CIRCUIT DIAGRAM
 ## Flowchart
 
 ![40da0e09-308e-44db-87df-6887d67e66d6](https://user-images.githubusercontent.com/120102752/213654601-2f6a13dc-1c77-4fcb-9053-4d1345970455.JPG)
+
+
+
+
+
+##  DRAWING UNIT
+
+## 3rd Modelling
+![Screenshot (66)](https://user-images.githubusercontent.com/120154156/213957094-da85c59b-779e-454c-ad70-e17cf3c856d8.png)
+![Screenshot (67)](https://user-images.githubusercontent.com/120154156/213957132-247edee3-441c-4e41-bab8-9bf28c9dc1dc.png)
+![Screenshot (68)](https://user-images.githubusercontent.com/120154156/213957154-3fc3f356-f765-43e0-830f-2544c8fd9ca9.png)
+
+## Circuit Diagram
+
+![Screenshot (69)](https://user-images.githubusercontent.com/120154156/213957879-ad5b1472-ae19-4e08-aab5-0885d6321633.png)
+
+
+
+
 
 
 

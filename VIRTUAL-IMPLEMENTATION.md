@@ -51,6 +51,12 @@ CIRCUIT DIAGRAM
 ![INDICATION (2)](https://user-images.githubusercontent.com/120176005/213650951-f9629d25-e25a-46f0-90f3-d152b95d43ec.PNG)
 
 
+
+## Bill of Material 
+![Screenshot (74)](https://user-images.githubusercontent.com/120154156/214467802-c0142470-fce3-4f94-b670-c164bb1511bb.png)
+
+
+
 ## Flowchart
 
 ![40da0e09-308e-44db-87df-6887d67e66d6](https://user-images.githubusercontent.com/120102752/213654601-2f6a13dc-1c77-4fcb-9053-4d1345970455.JPG)
@@ -69,6 +75,11 @@ CIRCUIT DIAGRAM
 ## Circuit Diagram
 
 ![Screenshot (69)](https://user-images.githubusercontent.com/120154156/213957879-ad5b1472-ae19-4e08-aab5-0885d6321633.png)
+
+
+## Bill of material 
+![Screenshot (73)](https://user-images.githubusercontent.com/120154156/214467916-c71cf06f-48c3-43ad-9f9a-049ab3acb2e8.png)
+
 
 
 

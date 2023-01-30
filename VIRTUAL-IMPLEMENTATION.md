@@ -68,9 +68,6 @@ CIRCUIT DIAGRAM
 ##  DRAWING UNIT(1864),(1843)
 
 ## 3rd Modelling
-![Screenshot (66)](https://user-images.githubusercontent.com/120154156/213957094-da85c59b-779e-454c-ad70-e17cf3c856d8.png)
-![Screenshot (67)](https://user-images.githubusercontent.com/120154156/213957132-247edee3-441c-4e41-bab8-9bf28c9dc1dc.png)
-![Screenshot (68)](https://user-images.githubusercontent.com/120154156/213957154-3fc3f356-f765-43e0-830f-2544c8fd9ca9.png)
 
 ## Circuit Diagram
 

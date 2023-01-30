@@ -69,6 +69,9 @@ CIRCUIT DIAGRAM
 
 ## 3rd Modelling
 
+![3D 1](https://user-images.githubusercontent.com/120084180/215579581-3da48c8a-3869-4f20-b70a-ea68f7b063fd.png)
+
+
 ## Circuit Diagram
 
 ![Screenshot (69)](https://user-images.githubusercontent.com/120154156/213957879-ad5b1472-ae19-4e08-aab5-0885d6321633.png)

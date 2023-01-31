@@ -103,6 +103,9 @@ CIRCUIT DIAGRAM
 ![3d ](https://user-images.githubusercontent.com/120084180/215691850-76ccdc4c-59a8-4463-b1b3-b5a9d2e9b381.png)
 
 
+## CIRCUIT DIAGRAM
+
+![danu](https://user-images.githubusercontent.com/120176005/215769282-a6097104-cc15-4e93-a4d2-21eee2b03767.PNG)
 
 
 

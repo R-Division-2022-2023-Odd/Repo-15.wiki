@@ -54,7 +54,7 @@ CIRCUIT DIAGRAM
 
 ## Bill of Material 
 |SL.NO|COMPONENTS|Material with which part is made of | DISCRIPTION|QUANTITY|PRICE|
-|-----|----------|-----------|--------|-----|
+|-----|----------|------------------------------------|------------|--------|-----|
 |01|IR Sensor|Obstacles avoindence sensor|small size with better distance sense |01|
 |02|LED|-|LED for indication |4|20|
 |03|Button|-|To change the pattern and on\off|2|25|

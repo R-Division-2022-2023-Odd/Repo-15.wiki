@@ -84,7 +84,18 @@ CIRCUIT DIAGRAM
 
 ## Bill of material 
 ![Screenshot (73)](https://user-images.githubusercontent.com/120154156/214467916-c71cf06f-48c3-43ad-9f9a-049ab3acb2e8.png)
-
+|SL.NO|COMPONENTS|DISCRIPTION|QUANTITY|PRICE|
+|-----|----------|-----------|--------|-----|
+|01|Servo Motor|Tower SG-90|2|170|
+|02|Stepper Motor|28BYJ-48|1|136|
+|03|Breadboard|half size|1|80|
+|04|ARDINO MEGA 2560| -  |01|1340|
+|05|Wheel|-|2|100|
+|06|Acrelic Sheet |150mm*100mm|1|-|
+|07|Jumper wire |Male-female,female-female |20|20|
+|08|Nuts and bolts|Small||25|
+|09|pen Holder|plastic|01|20|
+|10|USB Cable|-|1|200| 
 
 
 

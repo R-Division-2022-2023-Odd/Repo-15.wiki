@@ -74,7 +74,7 @@ CIRCUIT DIAGRAM
 
 ## 3rd Modelling
 
-![3d ](https://user-images.githubusercontent.com/120084180/215690712-bb795548-9b5a-459a-aa07-779a8d03db84.png)
+![d](https://user-images.githubusercontent.com/120084180/215691546-1b5266c3-8227-4e66-826e-b6672a203f78.png)
 
 
 ## Circuit Diagram
@@ -96,6 +96,11 @@ CIRCUIT DIAGRAM
 |09|pen Holder|plastic|01|20|
 |10|USB Cable|-|1|200| 
 
+Integrated 3D model, Circuit diagram, Bill of materials and Flowchart
+
+3D MODEL
+
+![3d ](https://user-images.githubusercontent.com/120084180/215691850-76ccdc4c-59a8-4463-b1b3-b5a9d2e9b381.png)
 
 
 

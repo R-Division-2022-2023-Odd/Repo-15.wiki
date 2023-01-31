@@ -83,7 +83,6 @@ CIRCUIT DIAGRAM
 
 
 ## Bill of material 
-![Screenshot (73)](https://user-images.githubusercontent.com/120154156/214467916-c71cf06f-48c3-43ad-9f9a-049ab3acb2e8.png)
 |SL.NO|COMPONENTS|DISCRIPTION|QUANTITY|PRICE|
 |-----|----------|-----------|--------|-----|
 |01|Servo Motor|Tower SG-90|2|170|

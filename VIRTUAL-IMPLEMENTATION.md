@@ -53,7 +53,12 @@ CIRCUIT DIAGRAM
 
 
 ## Bill of Material 
-![Screenshot (74)](https://user-images.githubusercontent.com/120154156/214467802-c0142470-fce3-4f94-b670-c164bb1511bb.png)
+|SL.NO|COMPONENTS|Material with which part is made of | DISCRIPTION|QUANTITY|PRICE|
+|-----|----------|-----------|--------|-----|
+|01|IR Sensor|Obstacles avoindence sensor|small size with better distance sense |01|
+|02|LED|-|LED for indication |4|20|
+|03|Button|-|To change the pattern and on\off|2|25|
+
 
 
 

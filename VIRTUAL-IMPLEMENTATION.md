@@ -74,7 +74,7 @@ CIRCUIT DIAGRAM
 
 ## 3rd Modelling
 
-![3D 1](https://user-images.githubusercontent.com/120084180/215579581-3da48c8a-3869-4f20-b70a-ea68f7b063fd.png)
+![3d ](https://user-images.githubusercontent.com/120084180/215690712-bb795548-9b5a-459a-aa07-779a8d03db84.png)
 
 
 ## Circuit Diagram
@@ -90,7 +90,7 @@ CIRCUIT DIAGRAM
 |03|Breadboard|half size|1|80|
 |04|ARDINO MEGA 2560| -  |01|1340|
 |05|Wheel|-|2|100|
-|06|Acrelic Sheet |150mm*100mm|1|-|
+|06|Acrylic Sheet |150mm*100mm|1|-|
 |07|Jumper wire |Male-female,female-female |20|20|
 |08|Nuts and bolts|Small||25|
 |09|pen Holder|plastic|01|20|

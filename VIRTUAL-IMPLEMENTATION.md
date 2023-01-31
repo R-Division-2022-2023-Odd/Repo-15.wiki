@@ -96,7 +96,7 @@ CIRCUIT DIAGRAM
 |09|pen Holder|plastic|01|20|
 |10|USB Cable|-|1|200| 
 
-Integrated 3D model, Circuit diagram, Bill of materials and Flowchart
+****Integrated 3D model, Circuit diagram, Bill of materials and Flowchart****
 
 3D MODEL
 
